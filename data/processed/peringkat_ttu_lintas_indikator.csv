@@ -1,0 +1,24 @@
+kelompok,indikator,tahun,arah_risiko,ttu_nilai,ttu_peringkat,n,persentil_risiko
+outcome,Stunting e-PPGBM 2022,2022,tinggi = risiko,24.41,2,22,0.952
+outcome,Stunting e-PPGBM 2023,2023,tinggi = risiko,22.61,2,22,0.952
+outcome,Stunting e-PPGBM 2024,2024,tinggi = risiko,25.87,2,22,0.952
+outcome,Stunting e-PPGBM 2025,2025,tinggi = risiko,30.01,3,22,0.905
+outcome,Stunting SSGI 2021,2021,tinggi = risiko,46.7,2,22,0.952
+outcome,Stunting SSGI 2024,2024,tinggi = risiko,47.3,3,21,0.9
+outcome,Underweight e-PPGBM 2024,2024,tinggi = risiko,28.8,2,22,0.952
+outcome,Underweight e-PPGBM 2025,2025,tinggi = risiko,27.31,4,22,0.857
+outcome,Underweight SSGI 2021,2021,tinggi = risiko,32.4,6,22,0.762
+outcome,Underweight SSGI 2024,2024,tinggi = risiko,40.3,5,21,0.8
+outcome,Wasting e-PPGBM 2025,2025,tinggi = risiko,8.83,13,22,0.429
+outcome,Wasting SSGI 2021,2021,tinggi = risiko,10.9,10,22,0.571
+outcome,Wasting SSGI 2024,2024,tinggi = risiko,16.0,9,21,0.6
+faktor,Kemiskinan,2024,tinggi = risiko,20.89,12,22,0.476
+faktor,Kematian bayi,2024,tinggi = risiko,5.0,16,22,0.286
+faktor,Tanpa jaminan kesehatan,2024,tinggi = risiko,32.5,6,22,0.762
+faktor,Tidak punya ijazah,2024,tinggi = risiko,19.16,16,22,0.286
+faktor,Sanitasi layak,2024,rendah = risiko,80.84,10,22,0.571
+faktor,Air minum layak,2024,rendah = risiko,92.51,14,22,0.381
+faktor,IPM,2024,rendah = risiko,67.27,8,22,0.667
+faktor,Imunisasi dasar lengkap,2024,rendah = risiko,63.68,2,22,0.952
+faktor,Persalinan oleh dokter,2024,rendah = risiko,27.62,9,22,0.619
+faktor,Persalinan oleh bidan,2024,rendah = risiko,65.3,16,22,0.286
